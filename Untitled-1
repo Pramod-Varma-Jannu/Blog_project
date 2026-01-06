@@ -1,0 +1,42 @@
+ <div class="container-fluid" >
+        <div class="row" >
+         
+          <div class="container-fluid d-flex  ">
+            <div class="row" >
+
+              <div class="col-md-3">
+
+              <div class="row justify-content-center">           
+<div class="  d-flex  border  border-danger " style="height: 500px; width: 250px;" >
+  <img src="blog-1.jpg" style="height: 200px; width: 400px; " alt="">
+  <p class="" style="color:rgb(94, 90, 90) ;">Politics</p>
+  <h5>Lorem, ipsum dolor sit amet apple consectetur adipisi commodi.</h5>
+  <img src="blog-author.jpg" style="height:100px; width: 100px; border-radius: 80px;" alt="">
+ </div></div></div>
+
+ <div class="row">
+<div class="col-md-3 flex-column d-flex justify-content-center border border-danger m-4 "  >
+    <img src="blog-2.jpg"style="width: 300px;height: 200px; " alt="">
+<p  class="" style="color:rgb(94, 90, 90) ;" >Sports</p>
+<h5>Lorem, ipsum dolor sit amet apple consectetur adipisi commodi.</h5>
+<img src="blog-author-2.jpg" style="height:100px; width: 100px; border-radius: 80px;" alt="">
+
+  </div></div>
+
+ <div class="row">
+<div class="col-md-3 flex-column d-flex  border border-danger "  >
+    <img  class=" m-2 " src="blog-3.jpg" style="width: 350px; height: 200px;"alt="">
+<p  class="" style="color:rgb(94, 90, 90) ;">Entertainment</p>
+<h5>Lorem, ipsum dolor sit amet apple consectetur adipisi commodi.</h5>
+<img src="blog-author-3.jpg" style="height:100px; width: 100px; border-radius: 80px;" alt="">
+
+  </div></div>
+
+
+            </div>
+          </div> 
+
+
+
+
+        </div>

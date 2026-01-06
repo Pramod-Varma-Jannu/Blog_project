@@ -1,0 +1,25 @@
+.card 
+{
+    -webkit-box-shadow: 5px 5px 19px -1px rgba(0,0,0,0.71);
+    -moz-box-shadow: 5px 5px 19px -1px rgba(0,0,0,0.71);
+    box-shadow: 5px 5px 19px -1px rgba(0,0,0,0.71);
+}
+.card:hover
+{
+z-index: 100;
+background-color:rgb(250, 228, 231);
+}
+.bi:hover
+{
+    zoom:104%;
+
+}
+.mt-2:hover
+{
+zoom: 105%;
+}
+.b:hover
+{
+ background-color: rgb(38, 77, 38);
+ color: white;
+}
